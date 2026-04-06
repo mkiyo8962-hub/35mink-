@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>参加方法</title>
+
+<style>
+body {
+    background:#0f172a;
+    color:white;
+    font-family:sans-serif;
+    text-align:center;
+    margin:0;
+}
+
+header {
+    padding:20px;
+    background:#020617;
+    font-size:28px;
+}
+
+.box {
+    background:#1e293b;
+    padding:20px;
+    margin:20px auto;
+    width:300px;
+    border-radius:10px;
+}
+
+.back {
+    display:inline-block;
+    margin:20px;
+    padding:10px 20px;
+    background:gray;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+</style>
+</head>
+
+<body>
+
+<a href="index.html" class="back">← ホームに戻る</a>
+
+<header>🚪 参加方法</header>
+
+<div class="box">
+<h2>サーバーIP</h2>
+
+<p id="ip">35mink.aternos.me:51804</p>
+
+<button onclick="copyIP()" style="
+padding:10px 20px;
+border:none;
+border-radius:8px;
+background:cyan;
+cursor:pointer;
+">
+コピー
+</button>
+
+<p>※クリックでコピーできます</p>
+</div>
+
+<script>
+function copyIP() {
+    const text = document.getElementById("ip").innerText;
+    navigator.clipboard.writeText(text);
+    alert("コピーした！");
+}
+</script>
+
+</body>
+</html>
